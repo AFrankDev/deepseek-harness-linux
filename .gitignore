@@ -23,6 +23,17 @@ linux-build/app/resources/app/dsh/node_modules/@deepseek-ai/libreoffice-kit-wasm
 # Build staging area (recreated by build-deb.sh)
 linux-build/deb-stage/
 
+# ---------------------------------------------------------------
+# Third-party license texts inside the app tree — kept on disk
+# (the .deb ships them) but not tracked here; only our own MIT
+# LICENSE lives at the repository root.
+# ---------------------------------------------------------------
+linux-build/app/LICENSE*
+linux-build/app/resources/**/[Ll][Ii][Cc][Ee][Nn][Ss][Ee]*
+linux-build/app/resources/**/[Ll][Ii][Cc][Ee][Nn][Cc][Ee]*
+linux-build/app/resources/**/[Cc][Oo][Pp][Yy][Ii][Nn][Gg]*
+linux-build/app/resources/**/[Nn][Oo][Tt][Ii][Cc][Ee]*
+
 # OS noise
 .DS_Store
 Thumbs.db
